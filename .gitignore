@@ -1,0 +1,24 @@
+# Environment & secrets (NEVER push these)
+.env
+.env.local
+.env*.local
+backend/.env
+frontend/.env.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+.vercel/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
